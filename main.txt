@@ -1,0 +1,1 @@
+:- func secret = string. secret = "mercury_default".
